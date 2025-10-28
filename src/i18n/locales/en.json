@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "Crop AI Recommender",
+    "subtitle": "Get intelligent crop recommendations, detect plant diseases, and analyze soil moisture with AI"
+  },
+  "auth": {
+    "logout": "Logout",
+    "history": "History"
+  },
+  "tabs": {
+    "cropRecommendations": "Crop Recommendations",
+    "diseaseDetection": "Disease Detection",
+    "soilMoisture": "Soil Moisture"
+  },
+  "weather": {
+    "title": "Weather Conditions",
+    "loading": "Loading weather...",
+    "error": "Unable to fetch weather",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed",
+    "rainfall": "Rainfall"
+  },
+  "cropForm": {
+    "title": "Enter Soil & Climate Data",
+    "nitrogen": "Nitrogen (N)",
+    "phosphorus": "Phosphorus (P)",
+    "potassium": "Potassium (K)",
+    "temperature": "Temperature (°C)",
+    "humidity": "Humidity (%)",
+    "ph": "pH Level",
+    "rainfall": "Rainfall (mm)",
+    "getCropRecommendation": "Get Crop Recommendation",
+    "analyzing": "Analyzing..."
+  },
+  "cropResults": {
+    "title": "Crop Recommendations",
+    "noResults": "No recommendations yet",
+    "noResultsDesc": "Enter your soil and climate data to get AI-powered crop recommendations",
+    "loading": "Analyzing your data..."
+  },
+  "diseaseDetection": {
+    "title": "Upload Plant Image",
+    "subtitle": "Take or upload a photo of your plant for disease detection",
+    "uploadButton": "Upload Image",
+    "analyzing": "Analyzing Image...",
+    "dragDrop": "Drag and drop an image or click to browse"
+  },
+  "diseaseResults": {
+    "title": "Disease Detection Results",
+    "noResults": "No results yet",
+    "noResultsDesc": "Upload a plant image to detect diseases",
+    "loading": "Analyzing image...",
+    "cropType": "Crop Type",
+    "diseaseName": "Disease",
+    "confidence": "Confidence",
+    "symptoms": "Symptoms",
+    "organicTreatment": "Organic Treatment",
+    "chemicalTreatment": "Chemical Treatment",
+    "preventionTips": "Prevention Tips"
+  },
+  "soilMoisture": {
+    "title": "Upload Soil Image",
+    "subtitle": "Take a photo of your soil for moisture analysis",
+    "uploadButton": "Upload Image",
+    "analyzing": "Analyzing Soil...",
+    "dragDrop": "Drag and drop a soil image or click to browse"
+  },
+  "soilMoistureResults": {
+    "title": "Soil Moisture Analysis",
+    "moistureLevel": "Moisture Level",
+    "confidence": "Confidence",
+    "description": "Analysis",
+    "irrigationRecommendation": "Irrigation Recommendation",
+    "weatherContext": "Weather Context",
+    "tips": "Tips",
+    "nutrients": {
+      "title": "Soil Nutrients",
+      "nitrogen": "Nitrogen (N)",
+      "phosphorus": "Phosphorus (P)",
+      "potassium": "Potassium (K)",
+      "ph": "pH Level"
+    }
+  },
+  "language": {
+    "select": "Language",
+    "english": "English",
+    "hindi": "हिंदी (Hindi)",
+    "marathi": "मराठी (Marathi)",
+    "tamil": "தமிழ் (Tamil)",
+    "telugu": "తెలుగు (Telugu)",
+    "gujarati": "ગુજરાતી (Gujarati)"
+  },
+  "sidebar": {
+    "user": "User",
+    "farmer": "Farmer",
+    "features": "Features",
+    "cropRecommendations": "Crop Recommendations",
+    "diseaseDetection": "Disease Detection",
+    "soilMoisture": "Soil Moisture",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your application preferences",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "notifications": "Notifications"
+  },
+  "profile": {
+    "title": "Profile",
+    "description": "Manage your farm profile and details",
+    "farmDetails": "Farm Details",
+    "farmDetailsDescription": "Update your farm information",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "state": "State",
+    "statePlaceholder": "Enter your state",
+    "district": "District",
+    "districtPlaceholder": "Enter your district",
+    "farmSize": "Farm Size",
+    "farmSizePlaceholder": "e.g., 5 acres",
+    "cropsGrown": "Crops Grown",
+    "cropsGrownPlaceholder": "Enter crop name",
+    "add": "Add",
+    "save": "Save Profile"
+  }
+}

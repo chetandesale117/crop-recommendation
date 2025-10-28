@@ -1,0 +1,13 @@
+project_id = "czkisumogphmvriivqxu"
+
+[functions.crop-recommend]
+verify_jwt = false
+
+[functions.detect-disease]
+verify_jwt = true
+
+[functions.get-weather]
+verify_jwt = false
+
+[functions.detect-soil-moisture]
+verify_jwt = false

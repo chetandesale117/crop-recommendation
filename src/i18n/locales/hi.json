@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "फसल एआई सिफारिशकर्ता",
+    "subtitle": "एआई के साथ बुद्धिमान फसल सिफारिशें प्राप्त करें, पौधों की बीमारियों का पता लगाएं और मिट्टी की नमी का विश्लेषण करें"
+  },
+  "auth": {
+    "logout": "लॉगआउट",
+    "history": "इतिहास"
+  },
+  "tabs": {
+    "cropRecommendations": "फसल सिफारिशें",
+    "diseaseDetection": "रोग पहचान",
+    "soilMoisture": "मिट्टी की नमी"
+  },
+  "weather": {
+    "title": "मौसम की स्थिति",
+    "loading": "मौसम लोड हो रहा है...",
+    "error": "मौसम प्राप्त करने में असमर्थ",
+    "temperature": "तापमान",
+    "humidity": "नमी",
+    "windSpeed": "हवा की गति",
+    "rainfall": "वर्षा"
+  },
+  "cropForm": {
+    "title": "मिट्टी और जलवायु डेटा दर्ज करें",
+    "nitrogen": "नाइट्रोजन (N)",
+    "phosphorus": "फास्फोरस (P)",
+    "potassium": "पोटैशियम (K)",
+    "temperature": "तापमान (°C)",
+    "humidity": "नमी (%)",
+    "ph": "पीएच स्तर",
+    "rainfall": "वर्षा (मिमी)",
+    "getCropRecommendation": "फसल सिफारिश प्राप्त करें",
+    "analyzing": "विश्लेषण कर रहे हैं..."
+  },
+  "cropResults": {
+    "title": "फसल सिफारिशें",
+    "noResults": "अभी तक कोई सिफारिश नहीं",
+    "noResultsDesc": "एआई-संचालित फसल सिफारिशें प्राप्त करने के लिए अपनी मिट्टी और जलवायु डेटा दर्ज करें",
+    "loading": "आपके डेटा का विश्लेषण कर रहे हैं..."
+  },
+  "diseaseDetection": {
+    "title": "पौधे की छवि अपलोड करें",
+    "subtitle": "रोग का पता लगाने के लिए अपने पौधे की फोटो लें या अपलोड करें",
+    "uploadButton": "छवि अपलोड करें",
+    "analyzing": "छवि का विश्लेषण कर रहे हैं...",
+    "dragDrop": "छवि को खींचें और छोड़ें या ब्राउज़ करने के लिए क्लिक करें"
+  },
+  "diseaseResults": {
+    "title": "रोग पहचान परिणाम",
+    "noResults": "अभी तक कोई परिणाम नहीं",
+    "noResultsDesc": "रोगों का पता लगाने के लिए पौधे की छवि अपलोड करें",
+    "loading": "छवि का विश्लेषण कर रहे हैं...",
+    "cropType": "फसल का प्रकार",
+    "diseaseName": "रोग",
+    "confidence": "विश्वास",
+    "symptoms": "लक्षण",
+    "organicTreatment": "जैविक उपचार",
+    "chemicalTreatment": "रासायनिक उपचार",
+    "preventionTips": "रोकथाम के सुझाव"
+  },
+  "soilMoisture": {
+    "title": "मिट्टी की छवि अपलोड करें",
+    "subtitle": "नमी विश्लेषण के लिए अपनी मिट्टी की फोटो लें",
+    "uploadButton": "छवि अपलोड करें",
+    "analyzing": "मिट्टी का विश्लेषण कर रहे हैं...",
+    "dragDrop": "मिट्टी की छवि को खींचें और छोड़ें या ब्राउज़ करने के लिए क्लिक करें"
+  },
+  "soilMoistureResults": {
+    "title": "मिट्टी की नमी विश्लेषण",
+    "moistureLevel": "नमी का स्तर",
+    "confidence": "विश्वास",
+    "description": "विश्लेषण",
+    "irrigationRecommendation": "सिंचाई की सिफारिश",
+    "weatherContext": "मौसम संदर्भ",
+    "tips": "सुझाव",
+    "nutrients": {
+      "title": "मिट्टी पोषक तत्व",
+      "nitrogen": "नाइट्रोजन (N)",
+      "phosphorus": "फास्फोरस (P)",
+      "potassium": "पोटेशियम (K)",
+      "ph": "pH स्तर"
+    }
+  },
+  "language": {
+    "select": "भाषा",
+    "english": "English",
+    "hindi": "हिंदी (Hindi)",
+    "marathi": "मराठी (Marathi)",
+    "tamil": "தமிழ் (Tamil)",
+    "telugu": "తెలుగు (Telugu)",
+    "gujarati": "ગુજરાતી (Gujarati)"
+  },
+  "sidebar": {
+    "user": "उपयोगकर्ता",
+    "farmer": "किसान",
+    "features": "सुविधाएँ",
+    "cropRecommendations": "फसल सिफारिशें",
+    "diseaseDetection": "रोग पहचान",
+    "soilMoisture": "मिट्टी की नमी",
+    "profile": "प्रोफ़ाइल",
+    "settings": "सेटिंग्स"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "description": "अपनी एप्लिकेशन प्राथमिकताएं प्रबंधित करें",
+    "language": "भाषा",
+    "theme": "थीम",
+    "light": "हल्का",
+    "dark": "गहरा",
+    "system": "सिस्टम",
+    "notifications": "सूचनाएं"
+  },
+  "profile": {
+    "title": "प्रोफ़ाइल",
+    "description": "अपनी खेती प्रोफ़ाइल और विवरण प्रबंधित करें",
+    "farmDetails": "खेत का विवरण",
+    "farmDetailsDescription": "अपनी खेती की जानकारी अपडेट करें",
+    "fullName": "पूरा नाम",
+    "fullNamePlaceholder": "अपना पूरा नाम दर्ज करें",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "अपना फोन नंबर दर्ज करें",
+    "state": "राज्य",
+    "statePlaceholder": "अपना राज्य दर्ज करें",
+    "district": "जिला",
+    "districtPlaceholder": "अपना जिला दर्ज करें",
+    "farmSize": "खेत का आकार",
+    "farmSizePlaceholder": "उदा. 5 एकड़",
+    "cropsGrown": "उगाई गई फसलें",
+    "cropsGrownPlaceholder": "फसल का नाम दर्ज करें",
+    "add": "जोड़ें",
+    "save": "प्रोफ़ाइल सहेजें"
+  }
+}

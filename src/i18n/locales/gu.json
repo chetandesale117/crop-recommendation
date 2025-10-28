@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "પાક AI ભલામણકર્તા",
+    "subtitle": "AIથી બુદ્ધિશાળી પાક ભલામણો મેળવો, છોડના રોગોને શોધો અને જમીનની ભેજનું વિશ્લેષણ કરો"
+  },
+  "auth": {
+    "logout": "લોગઆઉટ",
+    "history": "ઇતિહાસ"
+  },
+  "tabs": {
+    "cropRecommendations": "પાક ભલામણો",
+    "diseaseDetection": "રોગ શોધ",
+    "soilMoisture": "જમીનની ભેજ"
+  },
+  "weather": {
+    "title": "હવામાન પરિસ્થિતિઓ",
+    "loading": "હવામાન લોડ થઈ રહ્યું છે...",
+    "error": "હવામાન મેળવવામાં અસમર્થ",
+    "temperature": "તાપમાન",
+    "humidity": "ભેજ",
+    "windSpeed": "પવનની ગતિ",
+    "rainfall": "વરસાદ"
+  },
+  "cropForm": {
+    "title": "જમીન અને હવામાન ડેટા દાખલ કરો",
+    "nitrogen": "નાઇટ્રોજન (N)",
+    "phosphorus": "ફોસ્ફરસ (P)",
+    "potassium": "પોટેશિયમ (K)",
+    "temperature": "તાપમાન (°C)",
+    "humidity": "ભેજ (%)",
+    "ph": "pH સ્તર",
+    "rainfall": "વરસાદ (મિમી)",
+    "getCropRecommendation": "પાક ભલામણ મેળવો",
+    "analyzing": "વિશ્લેષણ કરી રહ્યું છે..."
+  },
+  "cropResults": {
+    "title": "પાક ભલામણો",
+    "noResults": "હજી સુધી કોઈ ભલામણો નથી",
+    "noResultsDesc": "AI-સંચાલિત પાક ભલામણો મેળવવા માટે તમારી જમીન અને હવામાન ડેટા દાખલ કરો",
+    "loading": "તમારા ડેટાનું વિશ્લેષણ કરી રહ્યું છે..."
+  },
+  "diseaseDetection": {
+    "title": "છોડની છબી અપલોડ કરો",
+    "subtitle": "રોગ શોધ માટે તમારા છોડનો ફોટો લો અથવા અપલોડ કરો",
+    "uploadButton": "છબી અપલોડ કરો",
+    "analyzing": "છબીનું વિશ્લેષણ કરી રહ્યું છે...",
+    "dragDrop": "છબી ખેંચો અને મૂકો અથવા બ્રાઉઝ કરવા માટે ક્લિક કરો"
+  },
+  "diseaseResults": {
+    "title": "રોગ શોધ પરિણામો",
+    "noResults": "હજી સુધી કોઈ પરિણામો નથી",
+    "noResultsDesc": "રોગોને શોધવા માટે છોડની છબી અપલોડ કરો",
+    "loading": "છબીનું વિશ્લેષણ કરી રહ્યું છે...",
+    "cropType": "પાકનો પ્રકાર",
+    "diseaseName": "રોગ",
+    "confidence": "વિશ્વાસ",
+    "symptoms": "લક્ષણો",
+    "organicTreatment": "કાર્બનિક સારવાર",
+    "chemicalTreatment": "રાસાયણિક સારવાર",
+    "preventionTips": "નિવારણ ટિપ્સ"
+  },
+  "soilMoisture": {
+    "title": "જમીનની છબી અપલોડ કરો",
+    "subtitle": "ભેજ વિશ્લેષણ માટે તમારી જમીનનો ફોટો લો",
+    "uploadButton": "છબી અપલોડ કરો",
+    "analyzing": "જમીનનું વિશ્લેષણ કરી રહ્યું છે...",
+    "dragDrop": "જમીનની છબી ખેંચો અને મૂકો અથવા બ્રાઉઝ કરવા માટે ક્લિક કરો"
+  },
+  "soilMoistureResults": {
+    "title": "જમીનની ભેજ વિશ્લેષણ",
+    "moistureLevel": "ભેજ સ્તર",
+    "confidence": "વિશ્વાસ",
+    "description": "વિશ્લેષણ",
+    "irrigationRecommendation": "સિંચાઈ ભલામણ",
+    "weatherContext": "હવામાન સંદર્ભ",
+    "tips": "ટિપ્સ",
+    "nutrients": {
+      "title": "જમીન પોષક તત્વો",
+      "nitrogen": "નાઇટ્રોજન (N)",
+      "phosphorus": "ફોસ્ફરસ (P)",
+      "potassium": "પોટેશિયમ (K)",
+      "ph": "pH સ્તર"
+    }
+  },
+  "language": {
+    "select": "ભાષા",
+    "english": "English",
+    "hindi": "हिंदी (Hindi)",
+    "marathi": "मराठी (Marathi)",
+    "tamil": "தமிழ் (Tamil)",
+    "telugu": "తెలుగు (Telugu)",
+    "gujarati": "ગુજરાતી (Gujarati)"
+  },
+  "sidebar": {
+    "user": "વપરાશકર્તા",
+    "farmer": "ખેડૂત",
+    "features": "લક્ષણો",
+    "cropRecommendations": "પાક ભલામણો",
+    "diseaseDetection": "રોગ શોધ",
+    "soilMoisture": "માટી ભેજ",
+    "profile": "પ્રોફાઇલ",
+    "settings": "સેટિંગ્સ"
+  },
+  "settings": {
+    "title": "સેટિંગ્સ",
+    "description": "તમારી એપ્લિકેશન પસંદગીઓ સંચાલિત કરો",
+    "language": "ભાષા",
+    "theme": "થીમ",
+    "light": "પ્રકાશ",
+    "dark": "અંધારું",
+    "system": "સિસ્ટમ",
+    "notifications": "સૂચનાઓ"
+  },
+  "profile": {
+    "title": "પ્રોફાઇલ",
+    "description": "તમારી ખેતી પ્રોફાઇલ અને વિગતો સંચાલિત કરો",
+    "farmDetails": "ખેતરની વિગતો",
+    "farmDetailsDescription": "તમારી ખેતીની માહિતી અપડેટ કરો",
+    "fullName": "પૂરું નામ",
+    "fullNamePlaceholder": "તમારું પૂરું નામ દાખલ કરો",
+    "phone": "ફોન નંબર",
+    "phonePlaceholder": "તમારો ફોન નંબર દાખલ કરો",
+    "state": "રાજ્ય",
+    "statePlaceholder": "તમારું રાજ્ય દાખલ કરો",
+    "district": "જિલ્લો",
+    "districtPlaceholder": "તમારો જિલ્લો દાખલ કરો",
+    "farmSize": "ખેતરનું કદ",
+    "farmSizePlaceholder": "દા.ત. 5 એકર",
+    "cropsGrown": "ઉગાડવામાં આવેલ પાક",
+    "cropsGrownPlaceholder": "પાકનું નામ દાખલ કરો",
+    "add": "ઉમેરો",
+    "save": "પ્રોફાઇલ સાચવો"
+  }
+}

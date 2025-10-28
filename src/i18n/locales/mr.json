@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "पीक एआय शिफारसकर्ता",
+    "subtitle": "एआयच्या सहाय्याने बुद्धिमान पीक शिफारसी मिळवा, वनस्पतींचे रोग शोधा आणि मातीच्या आर्द्रतेचे विश्लेषण करा"
+  },
+  "auth": {
+    "logout": "लॉगआउट",
+    "history": "इतिहास"
+  },
+  "tabs": {
+    "cropRecommendations": "पीक शिफारसी",
+    "diseaseDetection": "रोग शोध",
+    "soilMoisture": "मातीची आर्द्रता"
+  },
+  "weather": {
+    "title": "हवामान परिस्थिती",
+    "loading": "हवामान लोड होत आहे...",
+    "error": "हवामान मिळविण्यात अक्षम",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "windSpeed": "वाऱ्याचा वेग",
+    "rainfall": "पाऊस"
+  },
+  "cropForm": {
+    "title": "माती आणि हवामान डेटा प्रविष्ट करा",
+    "nitrogen": "नायट्रोजन (N)",
+    "phosphorus": "फॉस्फरस (P)",
+    "potassium": "पोटॅशियम (K)",
+    "temperature": "तापमान (°C)",
+    "humidity": "आर्द्रता (%)",
+    "ph": "पीएच पातळी",
+    "rainfall": "पाऊस (मिमी)",
+    "getCropRecommendation": "पीक शिफारस मिळवा",
+    "analyzing": "विश्लेषण करत आहे..."
+  },
+  "cropResults": {
+    "title": "पीक शिफारसी",
+    "noResults": "अद्याप कोणत्याही शिफारसी नाहीत",
+    "noResultsDesc": "एआय-संचालित पीक शिफारसी मिळविण्यासाठी आपली माती आणि हवामान डेटा प्रविष्ट करा",
+    "loading": "आपल्या डेटाचे विश्लेषण करत आहे..."
+  },
+  "diseaseDetection": {
+    "title": "वनस्पती प्रतिमा अपलोड करा",
+    "subtitle": "रोग शोधासाठी आपल्या वनस्पतीचा फोटो घ्या किंवा अपलोड करा",
+    "uploadButton": "प्रतिमा अपलोड करा",
+    "analyzing": "प्रतिमेचे विश्लेषण करत आहे...",
+    "dragDrop": "प्रतिमा ड्रॅग आणि ड्रॉप करा किंवा ब्राउझ करण्यासाठी क्लिक करा"
+  },
+  "diseaseResults": {
+    "title": "रोग शोध परिणाम",
+    "noResults": "अद्याप कोणतेही परिणाम नाहीत",
+    "noResultsDesc": "रोग शोधण्यासाठी वनस्पती प्रतिमा अपलोड करा",
+    "loading": "प्रतिमेचे विश्लेषण करत आहे...",
+    "cropType": "पिकाचा प्रकार",
+    "diseaseName": "रोग",
+    "confidence": "विश्वास",
+    "symptoms": "लक्षणे",
+    "organicTreatment": "सेंद्रिय उपचार",
+    "chemicalTreatment": "रासायनिक उपचार",
+    "preventionTips": "प्रतिबंध टिपा"
+  },
+  "soilMoisture": {
+    "title": "मातीची प्रतिमा अपलोड करा",
+    "subtitle": "आर्द्रता विश्लेषणासाठी आपल्या मातीचा फोटो घ्या",
+    "uploadButton": "प्रतिमा अपलोड करा",
+    "analyzing": "मातीचे विश्लेषण करत आहे...",
+    "dragDrop": "मातीची प्रतिमा ड्रॅग आणि ड्रॉप करा किंवा ब्राउझ करण्यासाठी क्लिक करा"
+  },
+  "soilMoistureResults": {
+    "title": "मातीची आर्द्रता विश्लेषण",
+    "moistureLevel": "आर्द्रता पातळी",
+    "confidence": "विश्वास",
+    "description": "विश्लेषण",
+    "irrigationRecommendation": "सिंचन शिफारस",
+    "weatherContext": "हवामान संदर्भ",
+    "tips": "टिपा",
+    "nutrients": {
+      "title": "मातीचे पोषक",
+      "nitrogen": "नायट्रोजन (N)",
+      "phosphorus": "फॉस्फरस (P)",
+      "potassium": "पोटॅशियम (K)",
+      "ph": "pH पातळी"
+    }
+  },
+  "language": {
+    "select": "भाषा",
+    "english": "English",
+    "hindi": "हिंदी (Hindi)",
+    "marathi": "मराठी (Marathi)",
+    "tamil": "தமிழ் (Tamil)",
+    "telugu": "తెలుగు (Telugu)",
+    "gujarati": "ગુજરાતી (Gujarati)"
+  },
+  "sidebar": {
+    "user": "वापरकर्ता",
+    "farmer": "शेतकरी",
+    "features": "वैशिष्ट्ये",
+    "cropRecommendations": "पीक शिफारसी",
+    "diseaseDetection": "रोग शोध",
+    "soilMoisture": "माती ओलावा",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिंग्ज"
+  },
+  "settings": {
+    "title": "सेटिंग्ज",
+    "description": "तुमची अॅप्लिकेशन प्राधान्ये व्यवस्थापित करा",
+    "language": "भाषा",
+    "theme": "थीम",
+    "light": "हलका",
+    "dark": "गडद",
+    "system": "सिस्टम",
+    "notifications": "सूचना"
+  },
+  "profile": {
+    "title": "प्रोफाइल",
+    "description": "तुमची शेती प्रोफाइल आणि तपशील व्यवस्थापित करा",
+    "farmDetails": "शेताचे तपशील",
+    "farmDetailsDescription": "तुमची शेती माहिती अपडेट करा",
+    "fullName": "पूर्ण नाव",
+    "fullNamePlaceholder": "तुमचे पूर्ण नाव प्रविष्ट करा",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "तुमचा फोन नंबर प्रविष्ट करा",
+    "state": "राज्य",
+    "statePlaceholder": "तुमचे राज्य प्रविष्ट करा",
+    "district": "जिल्हा",
+    "districtPlaceholder": "तुमचा जिल्हा प्रविष्ट करा",
+    "farmSize": "शेताचा आकार",
+    "farmSizePlaceholder": "उदा. 5 एकर",
+    "cropsGrown": "पिके घेतलेली",
+    "cropsGrownPlaceholder": "पिकाचे नाव प्रविष्ट करा",
+    "add": "जोडा",
+    "save": "प्रोफाइल जतन करा"
+  }
+}

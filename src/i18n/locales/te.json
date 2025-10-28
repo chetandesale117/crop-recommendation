@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "పంట AI సిఫార్సుదారు",
+    "subtitle": "AIతో తెలివైన పంట సిఫార్సులను పొందండి, మొక్కల వ్యాధులను గుర్తించండి మరియు నేల తేమను విశ్లేషించండి"
+  },
+  "auth": {
+    "logout": "లాగ్అవుట్",
+    "history": "చరిత్ర"
+  },
+  "tabs": {
+    "cropRecommendations": "పంట సిఫార్సులు",
+    "diseaseDetection": "వ్యాధి గుర్తింపు",
+    "soilMoisture": "నేల తేమ"
+  },
+  "weather": {
+    "title": "వాతావరణ పరిస్థితులు",
+    "loading": "వాతావరణం లోడ్ అవుతోంది...",
+    "error": "వాతావరణం పొందలేకపోయింది",
+    "temperature": "ఉష్ణోగ్రత",
+    "humidity": "తేమ",
+    "windSpeed": "గాలి వేగం",
+    "rainfall": "వర్షపాతం"
+  },
+  "cropForm": {
+    "title": "నేల మరియు వాతావరణ డేటా నమోదు చేయండి",
+    "nitrogen": "నైట్రోజన్ (N)",
+    "phosphorus": "ఫాస్ఫరస్ (P)",
+    "potassium": "పొటాషియం (K)",
+    "temperature": "ఉష్ణోగ్రత (°C)",
+    "humidity": "తేమ (%)",
+    "ph": "pH స్థాయి",
+    "rainfall": "వర్షపాతం (మిమీ)",
+    "getCropRecommendation": "పంట సిఫార్సు పొందండి",
+    "analyzing": "విశ్లేషిస్తోంది..."
+  },
+  "cropResults": {
+    "title": "పంట సిఫార్సులు",
+    "noResults": "ఇంకా సిఫార్సులు లేవు",
+    "noResultsDesc": "AI-ఆధారిత పంట సిఫార్సులను పొందడానికి మీ నేల మరియు వాతావరణ డేటాను నమోదు చేయండి",
+    "loading": "మీ డేటాను విశ్లేషిస్తోంది..."
+  },
+  "diseaseDetection": {
+    "title": "మొక్క చిత్రాన్ని అప్లోడ్ చేయండి",
+    "subtitle": "వ్యాధి గుర్తింపు కోసం మీ మొక్క ఫోటో తీయండి లేదా అప్లోడ్ చేయండి",
+    "uploadButton": "చిత్రాన్ని అప్లోడ్ చేయండి",
+    "analyzing": "చిత్రాన్ని విశ్లేషిస్తోంది...",
+    "dragDrop": "చిత్రాన్ని లాగి వదలండి లేదా బ్రౌజ్ చేయడానికి క్లిక్ చేయండి"
+  },
+  "diseaseResults": {
+    "title": "వ్యాధి గుర్తింపు ఫలితాలు",
+    "noResults": "ఇంకా ఫలితాలు లేవు",
+    "noResultsDesc": "వ్యాధులను గుర్తించడానికి మొక్క చిత్రాన్ని అప్లోడ్ చేయండి",
+    "loading": "చిత్రాన్ని విశ్లేషిస్తోంది...",
+    "cropType": "పంట రకం",
+    "diseaseName": "వ్యాధి",
+    "confidence": "విశ్వాసం",
+    "symptoms": "లక్షణాలు",
+    "organicTreatment": "సేంద్రీయ చికిత్స",
+    "chemicalTreatment": "రసాయన చికిత్స",
+    "preventionTips": "నివారణ చిట్కాలు"
+  },
+  "soilMoisture": {
+    "title": "నేల చిత్రాన్ని అప్లోడ్ చేయండి",
+    "subtitle": "తేమ విశ్లేషణ కోసం మీ నేల ఫోటో తీయండి",
+    "uploadButton": "చిత్రాన్ని అప్లోడ్ చేయండి",
+    "analyzing": "నేలను విశ్లేషిస్తోంది...",
+    "dragDrop": "నేల చిత్రాన్ని లాగి వదలండి లేదా బ్రౌజ్ చేయడానికి క్లిక్ చేయండి"
+  },
+  "soilMoistureResults": {
+    "title": "నేల తేమ విశ్లేషణ",
+    "moistureLevel": "తేమ స్థాయి",
+    "confidence": "విశ్వాసం",
+    "description": "విశ్లేషణ",
+    "irrigationRecommendation": "నీటిపారుదల సిఫార్సు",
+    "weatherContext": "వాతావరణ సందర్భం",
+    "tips": "చిట్కాలు",
+    "nutrients": {
+      "title": "నేల పోషకాలు",
+      "nitrogen": "నైట్రోజన్ (N)",
+      "phosphorus": "ఫాస్ఫరస్ (P)",
+      "potassium": "పొటాషియం (K)",
+      "ph": "pH స్థాయి"
+    }
+  },
+  "language": {
+    "select": "భాష",
+    "english": "English",
+    "hindi": "हिंदी (Hindi)",
+    "marathi": "मराठी (Marathi)",
+    "tamil": "தமிழ் (Tamil)",
+    "telugu": "తెలుగు (Telugu)",
+    "gujarati": "ગુજરાતી (Gujarati)"
+  },
+  "sidebar": {
+    "user": "వినియోగదారు",
+    "farmer": "రైతు",
+    "features": "లక్షణాలు",
+    "cropRecommendations": "పంట సిఫార్సులు",
+    "diseaseDetection": "వ్యాధి గుర్తింపు",
+    "soilMoisture": "నేల తేమ",
+    "profile": "ప్రొఫైల్",
+    "settings": "సెట్టింగ్‌లు"
+  },
+  "settings": {
+    "title": "సెట్టింగ్‌లు",
+    "description": "మీ అప్లికేషన్ ప్రాధాన్యతలను నిర్వహించండి",
+    "language": "భాష",
+    "theme": "థీమ్",
+    "light": "లైట్",
+    "dark": "డార్క్",
+    "system": "సిస్టమ్",
+    "notifications": "నోటిఫికేషన్లు"
+  },
+  "profile": {
+    "title": "ప్రొఫైల్",
+    "description": "మీ వ్యవసాయ ప్రొఫైల్ మరియు వివరాలను నిర్వహించండి",
+    "farmDetails": "వ్యవసాయ వివరాలు",
+    "farmDetailsDescription": "మీ వ్యవసాయ సమాచారాన్ని నవీకరించండి",
+    "fullName": "పూర్తి పేరు",
+    "fullNamePlaceholder": "మీ పూర్తి పేరును నమోదు చేయండి",
+    "phone": "ఫోన్ నంబర్",
+    "phonePlaceholder": "మీ ఫోన్ నంబర్‌ను నమోదు చేయండి",
+    "state": "రాష్ట్రం",
+    "statePlaceholder": "మీ రాష్ట్రాన్ని నమోదు చేయండి",
+    "district": "జిల్లా",
+    "districtPlaceholder": "మీ జిల్లాను నమోదు చేయండి",
+    "farmSize": "వ్యవసాయ పరిమాణం",
+    "farmSizePlaceholder": "ఉదా. 5 ఎకరాలు",
+    "cropsGrown": "పండించిన పంటలు",
+    "cropsGrownPlaceholder": "పంట పేరును నమోదు చేయండి",
+    "add": "జోడించు",
+    "save": "ప్రొఫైల్‌ను సేవ్ చేయండి"
+  }
+}
